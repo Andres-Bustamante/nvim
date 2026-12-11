@@ -424,7 +424,10 @@ return {
       lazy = false,
       priority = 1000,
     },
-
+    {
+        "morhetz/gruvbox",
+        priority = 1000,
+    },
     {
       "xero/miasma.nvim",
       lazy = false,
